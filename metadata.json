@@ -1,0 +1,6 @@
+{
+  "name": "Eco Guard",
+  "description": "An interactive digital stewardship platform for tracking conservation footprint, managing wildlife rescues, registering illegal incidents, identifying species using AI, and exploring ecological maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
